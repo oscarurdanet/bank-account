@@ -1,0 +1,77 @@
+databaseChangeLog:
+  - changeSet:
+      id: 4
+      author: oscar
+      changes:
+        - insert:
+            tableName: account
+            columns:
+              - column:
+                  name: type
+                  value: CHECKING
+              - column:
+                  name: iban
+                  value: NL54RABO5138773127
+              - column:
+                  name: owner_name
+                  value: Alice Smith
+              - column:
+                  name: email
+                  value: alice@example.com
+              - column:
+                  name: balance
+                  valueNumeric: 180.00
+              - column:
+                  name: created_at
+                  valueDate: 2024-06-01T10:00:00
+              - column:
+                  name: created_by
+                  value: system
+        - insert:
+            tableName: account
+            columns:
+              - column:
+                  name: type
+                  value: SAVINGS
+              - column:
+                  name: iban
+                  value: NL74INGB8849764685
+              - column:
+                  name: owner_name
+                  value: Bob Johnson
+              - column:
+                  name: email
+                  value: bob@example.com
+              - column:
+                  name: balance
+                  valueNumeric: 100.00
+              - column:
+                  name: created_at
+                  valueDate: 2024-06-02T11:30:00
+              - column:
+                  name: created_by
+                  value: system
+        - insert:
+            tableName: account
+            columns:
+              - column:
+                  name: type
+                  value: BUSINESS
+              - column:
+                  name: iban
+                  value: NL08RABO7568468658
+              - column:
+                  name: balance
+                  valueNumeric: 90.75
+              - column:
+                  name: owner_name
+                  value: Carol Lee
+              - column:
+                  name: email
+                  value: carol@example.com
+              - column:
+                  name: created_at
+                  valueDate: 2024-06-03T09:15:00
+              - column:
+                  name: created_by
+                  value: system
