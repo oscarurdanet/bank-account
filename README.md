@@ -48,3 +48,14 @@ definitions implement the test logic. The following step definition structure is
 * `When` steps will typically invoke the REST API endpoints using RestTemplate to simulate user actions.
 * `Then` steps will verify the expected outcomes by asserting the data directly in the infrastructure layer. For this
   reason, the cucumber tests also depend on the Spring Boot context to have access to the repositories and other beans.
+
+## To build and deploy the application in docker container
+
+`mvn clean package`
+
+`docker-compose up --build --force-recreate`
+
+
+## To run the Integration tests
+
+`mvn verify`
